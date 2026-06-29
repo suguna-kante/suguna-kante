@@ -1,22 +1,20 @@
+# 👋 Hi, I'm Suguna Kante
 
-<div align="center">
+<h3 align="center">💻 Full-Stack Developer | 🚀 Backend Enthusiast | 🎓 B.Tech CSE Student</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=200&section=header&text=Suguna%20Kante&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20B.Tech%20CSE%20Student&descAlignY=58&descSize=18"/>
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Full-Stack+Developer;React+%7C+Node.js+%7C+PostgreSQL;Always+Learning+New+Technologies" />
+</p>
 
 ---
 
-# 👩‍💻 About Me
+## 👩‍💻 About Me
 
-I'm a final-year **B.Tech Computer Science** student from Andhra Pradesh, India, passionate about building scalable full-stack web applications and backend systems.
-
-- 🔭 Currently building with **React · Node.js · Express.js · PostgreSQL**
-- 🌱 Exploring **Backend Development**, **REST APIs**, and **Authentication**
-- 💡 Passionate about **Web Development** and **Software Engineering**
-- 🎯 Aspiring **Full-Stack Developer**
-- 📚 Currently learning **DSA**, **PostgreSQL**, and **System Design**
-- 📬 Reach me at **kantesuguna80@gmail.com**
+* 🎓 Final Year **B.Tech Computer Science Engineering**
+* 💻 Passionate about **Full-Stack Web Development**
+* 🌱 Currently learning **React, Node.js, PostgreSQL & System Design**
+* 🚀 Interested in **Backend Development & Software Engineering**
+* 📫 **Email:** [kantesuguna80@gmail.com](mailto:kantesuguna80@gmail.com)
 
 ---
 
@@ -24,27 +22,27 @@ I'm a final-year **B.Tech Computer Science** student from Andhra Pradesh, India,
 
 ### Frontend
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-### Backend & Databases
+### Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
+</p>
 
-### Languages & Tools
+### Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
@@ -52,115 +50,87 @@ I'm a final-year **B.Tech Computer Science** student from Andhra Pradesh, India,
 
 ## 🗂️ TaskFlow Pro
 
-> **AI-powered Kanban Task Management Application — React · Node.js · Express.js · PostgreSQL · Gemini AI**
+**AI-powered Kanban Task Management Application**
 
-A full-stack productivity application that helps users organize tasks efficiently with intelligent AI assistance.
+**Tech Stack:** React • Node.js • Express.js • PostgreSQL • Gemini AI
 
-### Features
-
-- 🤖 Gemini AI-powered task suggestions
-- 📅 Calendar scheduling and task planning
-- 🌙 Dark mode support
-- 📌 Priority-based task management
-- 🔐 Secure user authentication
-- 📱 Responsive modern UI
+* 🤖 AI Task Suggestions
+* 📅 Calendar Scheduling
+* 🌙 Dark Mode
+* 🔐 Authentication
+* 📱 Responsive Design
 
 ---
 
 ## 📚 Library Management System
 
-> **Library Management System — C++ · Data Structures**
+**C++ • Data Structures**
 
-A console-based application developed using **C++** and **Data Structures** to efficiently manage library operations.
-
-### Features
-
-- 📖 Book Issue & Return Management
-- 🔍 Search Books by ID or Title
-- 👤 User Record Management
-- 💾 File Handling for Data Storage
-- 📚 Arrays & Linked Lists for Efficient Data Management
-- ⚡ Fast and User-Friendly Interface
+* 📖 Book Issue & Return
+* 🔍 Search Books
+* 💾 File Handling
+* 📚 Arrays & Linked Lists
+* 👤 User Record Management
 
 ---
 
 ## 🧑‍💻 Student Management REST API
 
-> **RESTful Backend API — Node.js · Express.js · MongoDB · Mongoose**
+**Node.js • Express.js • MongoDB • Mongoose**
 
-A secure backend API built using **Node.js**, **Express.js**, and **MongoDB** following RESTful architecture to manage student records efficiently.
-
-### Features
-
-- 🔐 JWT Authentication & Authorization
-- ➕ Create, Read, Update & Delete (CRUD) Operations
-- 📦 MongoDB Database using Mongoose ODM
-- 🛣️ RESTful API Endpoints
-- 🏗️ MVC Architecture
-- ⚡ Error Handling & Data Validation
+* 🔐 JWT Authentication
+* 📦 CRUD Operations
+* 🏗️ MVC Architecture
+* ⚡ RESTful APIs
+* 📊 MongoDB Database
 
 ---
 
 # 📊 GitHub Stats
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=suguna-kante&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suguna-kante&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+> **Note:** If the GitHub stats service is temporarily unavailable, these cards may not load until the service is back online.
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=suguna-kante&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=suguna-kante&theme=tokyonight" />
 </p>
 
 ---
 
 # 🏆 Achievements
 
-| Badge | Achievement |
-|-------|-------------|
-| 💻 Full Stack | Built Full-Stack Web Applications |
-| 🚀 Backend | Developed REST APIs using Node.js & Express.js |
-| 🗄️ Database | Hands-on experience with PostgreSQL & MongoDB |
-| 📘 DSA | Continuously improving Problem Solving Skills |
+* 💻 Full-Stack Development
+* 🚀 Backend Development
+* 🗄️ PostgreSQL & MongoDB
+* 📘 Data Structures & Algorithms
 
 ---
 
 # 🤝 Connect with Me
 
-<div align="center">
+<p align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://suguna-kante.github.io/Portfolio/)
+<a href="https://suguna-kante.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suguna-kante-867b96290/)
+<a href="https://www.linkedin.com/in/suguna-kante-867b96290/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suguna-kante)
+<a href="https://github.com/suguna-kante">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kantesuguna80@gmail.com)
+<a href="mailto:kantesuguna80@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-</div>
-
----
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=suguna-kante&theme=tokyonight&no-frame=true&row=1&column=6)
-
-</div>
-
----
-
-<div align="center">
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=suguna-kante&theme=tokyo-night)
-
-</div>
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=suguna-kante.suguna-kante" />
+</p>
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=suguna-kante.suguna-kante)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=footer"/>
-
-</div>
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
