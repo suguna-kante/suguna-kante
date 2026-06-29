@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=200&section=header&text=Suguna%20Kante&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20B.Tech%20CSE%20Student&descAlignY=58&descSize=18"/>
@@ -164,4 +164,3 @@ A secure backend API built using **Node.js**, **Express.js**, and **MongoDB** fo
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=footer"/>
 
 </div>
-```
